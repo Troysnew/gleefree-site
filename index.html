@@ -4,115 +4,273 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GleeFree: gluten-free living, simplified</title>
-  <meta name="description" content="Scan any barcode for an instant gluten check, find gluten-free products at your store, and discover celiac-friendly restaurants nearby.">
+  <meta name="description" content="Scan a barcode for a clear gluten check, browse gluten-free products by store, and find places to eat with gluten-free options. Built by a family living with celiac disease.">
+  <link rel="canonical" href="https://gleefree.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gleefree.com/">
   <meta property="og:title" content="GleeFree: gluten-free living, simplified">
-  <meta property="og:description" content="Scan it. Know it's safe. Gluten-free products, stores and restaurants in one app.">
-  <meta name="theme-color" content="#0E5E6F">
-  <link rel="icon" href="favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:description" content="Check products, shop by store and find places to eat. Your all-in-one gluten-free companion.">
   <meta property="og:image" content="https://gleefree.com/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#083D46">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GleeFree","applicationCategory":"HealthApplication","operatingSystem":"iOS, Web","description":"Barcode gluten checks, gluten-free products by store and places to eat with gluten-free options.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://gleefree.com/"}
+  </script>
 </head>
 <body>
+  <!-- Shared icon set: from the GleeFree design package, drawn with currentColor -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-mark" viewBox="4 2 96 92"><path d="M74 29A35 35 0 1 0 80 65V52H54" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M51 43C50 22 71 8 94 8C93 32 75 45 51 43Z" fill="#C8F24A"/><path d="M51 43Q66 29 82 20" fill="none" stroke="#0E5A64" stroke-width="3.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5M7 8v8m3-8v8m4-8v8m3-8v8"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h3l3 12h12l2-9H6"/><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></symbol>
+      <symbol id="i-dine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v6a4 4 0 0 0 8 0V3M7 3v19M20 3c-4 0-5 4-5 9h5m0-9v19"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C2 8 10 3 21 3c0 11-5 19-17 17Zm0 0L15 9"/></symbol>
+      <symbol id="i-recipe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15a6 6 0 1 1 3-11 5 5 0 0 1 9 2 5 5 0 0 1 0 10v6H6zM6 18h12"/></symbol>
+      <symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17l-4-4m4 4-4 4M21 17H4l4-4m-4 4 4 4"/></symbol>
+      <symbol id="i-community" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 10a3 3 0 0 0 0-6m16 6a3 3 0 0 1 0-6M2 20v-3a5 5 0 0 1 3-4m17 7v-3a5 5 0 0 0-3-4"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+      <symbol id="i-keypad" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6.5 6.5l11 11m0-11-11 11"/></symbol>
+      <symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 6v8M12 18.5v.01"/></symbol>
+      <symbol id="i-question" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 1.9V14M12 18v.01"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M24 4v10M40 12l-7 7M8 12l7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="/"><img src="mark.png" alt=""><span>Glee<span class="free">Free</span></span></a>
-      <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+      <a class="brand" href="/" aria-label="GleeFree home"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>Glee<span class="free">Free</span></span></a>
+      <nav class="navlinks" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn small" href="mailto:hello@gleefree.com?subject=GleeFree%20early%20access">Get early access</a>
     </div>
   </header>
 
-  <main>
+  <main id="main">
+    <!-- Hero: the product experience is the centerpiece -->
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">Coming soon to iPhone and the web</span>
-          <h1>Scan it.<br><em>Know it's safe.</em></h1>
-          <p class="lead">Gluten-free living, simplified. Check any product in seconds, shop your store's GF aisle, and find celiac-friendly places to eat.</p>
-          <div class="cta">
-            <a class="btn primary" href="mailto:hello@gleefree.com?subject=GleeFree%20early%20access">Get early access</a>
-            <a class="btn ghost" href="#features">See how it works</a>
+          <span class="beta"><b>BETA</b> Now testing on iPhone</span>
+          <h1>Gluten-free living, <span class="accent">simplified.</span></h1>
+          <p class="lead">Check products, shop by store and find places to eat with more confidence. Your all-in-one gluten-free companion for everyday life.</p>
+          <div class="actions">
+            <a class="btn" href="mailto:hello@gleefree.com?subject=GleeFree%20early%20access">Get early access <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn secondary" href="#how">See how it works</a>
           </div>
-          <p class="note">Free to use. No account needed to scan.</p>
+          <p class="assure"><svg aria-hidden="true" style="color:var(--cert)"><use href="#i-shield"/></svg> Free to use. No account needed to scan products.</p>
         </div>
-        <div class="phone" aria-hidden="true">
-          <div class="screen">
-            <div class="tile">
-              <div><div class="brandline">Banza</div><div class="pname">Chickpea Rotini</div></div>
-              <div class="verdict"><div class="ic">&#10003;</div><div><b>Certified GF</b><span>GFCO seal. No gluten ingredients found.</span></div></div>
-              <div class="chips"><span class="chip">Seen at Publix</span><span class="chip lime">Swap ideas</span></div>
+
+        <div class="visual" role="img" aria-label="Illustration of the GleeFree scan screen with two example results: certified gluten-free, and contains gluten">
+          <div class="halo"></div>
+          <svg class="sprig one" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+          <svg class="sprig two" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+          <svg class="spark" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-spark"/></svg>
+
+          <div class="phone" aria-hidden="true">
+            <div class="screen">
+              <div class="status"><span>9:41</span><i></i></div>
+              <div class="apphead">
+                <span class="brand"><svg><use href="#i-mark"/></svg><span>Glee<span class="free">Free</span></span></span>
+                <span class="pill-beta">Beta</span>
+              </div>
+              <h3>Scan a Product</h3>
+              <p>Point your camera at any barcode for an instant gluten check.</p>
+              <div class="finder">
+                <div class="pack"><div class="bars"><span></span><em>0 12345 67890 5</em></div></div>
+                <i class="corner c1"></i><i class="corner c2"></i><i class="corner c3"></i><i class="corner c4"></i>
+                <i class="laser"></i>
+              </div>
+              <div class="typebar"><svg><use href="#i-keypad"/></svg> Type a barcode</div>
+              <div class="tabbar">
+                <div><svg><use href="#i-home"/></svg>Home</div>
+                <div class="on"><svg><use href="#i-scan"/></svg>Scan</div>
+                <div><svg><use href="#i-cart"/></svg>Shop</div>
+                <div><svg><use href="#i-dine"/></svg>Dine</div>
+                <div><svg><use href="#i-list"/></svg>List</div>
+              </div>
             </div>
-            <div class="tile">
-              <div><div class="brandline">Progresso</div><div class="pname">Beef Barley Soup</div></div>
-              <div class="verdict bad"><div class="ic">&#10005;</div><div><b>Contains gluten</b><span>Barley found in ingredients.</span></div></div>
+          </div>
+
+          <div class="results">
+            <div class="result ok">
+              <span class="mark"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
+              <div><strong>Certified gluten-free</strong><small>Example: certification seal on file</small></div>
+              <img src="assets/product-pasta.svg" alt="">
             </div>
-            <div class="tabbar">
-              <span class="on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22300A" stroke-width="2.2" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M11 8v8M15 8v8"/></svg></span>
-              <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-2 11H5L3 9zM8 9l4-6 4 6"/></svg></span>
-              <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v6M5 3v6M17 21V3c-2 1-3 4-3 8h3"/></svg></span>
-              <span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></span>
+            <div class="result no">
+              <span class="mark"><svg aria-hidden="true"><use href="#i-x"/></svg></span>
+              <div><strong>Contains gluten</strong><small>Example: barley in the ingredients</small></div>
+              <img src="assets/product-soup.svg" alt="">
             </div>
+            <p class="illus">Illustrative results only</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="features" id="features">
+    <!-- Core features, available now -->
+    <section class="core" id="features" aria-label="Core features">
+      <div class="wrap core-grid">
+        <a class="feature" href="#how">
+          <svg class="fi" aria-hidden="true"><use href="#i-scan"/></svg>
+          <div><h3>Scan products</h3><p>Get clear gluten information, and the reasons behind it, from a quick barcode scan.</p></div>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="feature" href="#more">
+          <svg class="fi" aria-hidden="true"><use href="#i-cart"/></svg>
+          <div><h3>Shop gluten-free</h3><p>Browse gluten-free products by store, from Aldi and Publix to Walmart, Kroger and more.</p></div>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="feature" href="#more">
+          <svg class="fi" aria-hidden="true"><use href="#i-dine"/></svg>
+          <div><h3>Find places to eat</h3><p>Discover nearby restaurants with gluten-free options and dedicated gluten-free kitchens.</p></div>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="more">
       <div class="wrap">
-        <h2>Everything gluten-free, in one place</h2>
-        <p class="sub">Built by a family living with celiac disease, for everyone who reads every label.</p>
-        <div class="grid">
-          <div class="card">
-            <div class="ic lime"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22300A" stroke-width="2" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M11 8v8M15 8v8M18 8v8"/></svg></div>
-            <h3>Instant barcode check</h3>
-            <p>Point your camera at a barcode. We flag wheat, barley, rye, malt, oats and hidden sources, and explain why.</p>
-          </div>
-          <div class="card">
-            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E5E6F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-2 11H5L3 9zM8 9l4-6 4 6"/></svg></div>
-            <h3>Shop by store</h3>
-            <p>Browse gluten-free products at Aldi, Walmart, Publix, Kroger, Target, Trader Joe's and more.</p>
-          </div>
-          <div class="card">
-            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E5E6F" stroke-width="2" stroke-linecap="round"><path d="M7 3v8a2 2 0 0 0 2 2v8M11 3v6M5 3v6M17 21V3c-2 1-3 4-3 8h3"/></svg></div>
-            <h3>Eat out with confidence</h3>
-            <p>Find dedicated GF kitchens and places with GF menus near you, with safety ratings from the community.</p>
-          </div>
-          <div class="card">
-            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E5E6F" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></svg></div>
-            <h3>Powered by the community</h3>
-            <p>Add missing products, report where you found them, and review restaurants so the next person knows.</p>
-          </div>
-          <div class="card">
-            <div class="ic lime"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22300A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
-            <h3>Make any recipe gluten-free</h3>
-            <p>Paste a recipe link. We flag the gluten, suggest swaps like GF flour or tamari, and save it with a GF badge.</p>
-          </div>
-          <div class="card">
-            <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E5E6F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></div>
+        <div class="center">
+          <span class="eyebrow">Everyday essentials</span>
+          <h2>One app. More possibilities.</h2>
+          <p>Built by a family living with celiac disease, for everyone who reads every label. These are in the app today.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="now">Available now</span>
+            <div class="icon lime"><svg aria-hidden="true"><use href="#i-recipe"/></svg></div>
+            <h3>Gluten-free recipes</h3>
+            <p>Save recipes from a link or by pasting them in. Gluten ingredients are flagged so you know what to change.</p>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <div class="icon"><svg aria-hidden="true"><use href="#i-swap"/></svg></div>
+            <h3>Ingredient swaps</h3>
+            <p>Get suggested swaps, like gluten-free flour blends or tamari, to adapt a recipe you already love.</p>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <div class="icon"><svg aria-hidden="true"><use href="#i-list"/></svg></div>
             <h3>Shared shopping lists</h3>
             <p>Build a list from what you scan and share it with your household. Check items off together, live.</p>
-          </div>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <div class="icon lime"><svg aria-hidden="true"><use href="#i-community"/></svg></div>
+            <h3>Powered by the community</h3>
+            <p>Add missing products, report which store you found them at, and share recipes with other members.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <div class="wrap">
-      <div class="band">
-        <div>
-          <h2>Be first to try GleeFree</h2>
-          <p>We're testing now. Email us and we'll send you an invite when the beta opens.</p>
+    <!-- How it works + result states -->
+    <section class="section soft" id="how">
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow">Clarity at every step</span>
+          <h2>From barcode to better decisions.</h2>
+          <p>GleeFree reads the ingredient list and label claims, then tells you what it found and why.</p>
         </div>
-        <a class="btn" href="mailto:hello@gleefree.com?subject=GleeFree%20early%20access">Request an invite</a>
+        <div class="steps">
+          <article class="step"><div class="num">1</div><h3>Scan or search</h3><p>Point your camera at a barcode, or type the number if the camera can't read it.</p></article>
+          <article class="step"><div class="num">2</div><h3>Understand the result</h3><p>See the verdict, the ingredients that triggered it and where the information came from.</p></article>
+          <article class="step"><div class="num">3</div><h3>Make an informed choice</h3><p>Check the package in your hand and decide what's right for your needs.</p></article>
+        </div>
+
+        <h3 class="states-title">Every result means something specific</h3>
+        <p class="states-sub">We keep certification, label claims and ingredient checks separate, because they are not the same thing.</p>
+        <div class="states">
+          <div class="state cert"><span class="si"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><strong>Certified gluten-free</strong><span>Carries a third-party certification seal, such as GFCO. Still check the current package.</span></div></div>
+          <div class="state label"><span class="si"><svg aria-hidden="true"><use href="#i-tag"/></svg></span><div><strong>Labeled gluten-free</strong><span>The package says gluten-free. In the US, that means under 20 ppm of gluten.</span></div></div>
+          <div class="state ingr"><span class="si"><svg aria-hidden="true"><use href="#i-check"/></svg></span><div><strong>No gluten ingredients found</strong><span>Based on the ingredient list only. Not a certification, and cross-contact is possible.</span></div></div>
+          <div class="state warn"><span class="si"><svg aria-hidden="true"><use href="#i-warn"/></svg></span><div><strong>Use caution</strong><span>Something needs a closer look, like oats, a "may contain wheat" note or an unclear ingredient.</span></div></div>
+          <div class="state bad"><span class="si"><svg aria-hidden="true"><use href="#i-x"/></svg></span><div><strong>Contains gluten</strong><span>Wheat, barley, rye, malt or another gluten source is listed.</span></div></div>
+          <div class="state unk"><span class="si"><svg aria-hidden="true"><use href="#i-question"/></svg></span><div><strong>Unable to verify</strong><span>Not enough information yet. Read the package, or add the product so others can benefit.</span></div></div>
+        </div>
+        <p class="caveat"><svg aria-hidden="true"><use href="#i-info"/></svg><span><b>A scan is a helper, not a guarantee.</b> Recipes change and product data can be out of date or incomplete. Always read the current package, and contact the manufacturer when you're unsure.</span></p>
       </div>
-    </div>
+    </section>
+
+    <!-- Roadmap: planned, not available today -->
+    <section class="section" id="roadmap">
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow">What's next</span>
+          <h2>Growing with you.</h2>
+          <p>These features are planned and not available today.</p>
+        </div>
+        <div class="roadmap">
+          <div class="label"><strong>Coming soon</strong><span>On the roadmap</span></div>
+          <article class="plan"><svg aria-hidden="true"><use href="#i-leaf"/></svg><div><h3>Gluten-free alternatives</h3><p>When something contains gluten, see gluten-free options in the same category.</p><span class="tag">Planned</span></div></article>
+          <article class="plan"><svg aria-hidden="true"><use href="#i-community"/></svg><div><h3>Product reviews</h3><p>Ratings and notes on products from people who live gluten-free.</p><span class="tag">Planned</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="faq">
+      <div class="wrap">
+        <div class="center"><span class="eyebrow">FAQ</span><h2>A few things to know.</h2></div>
+        <div class="faq">
+          <details><summary>Do I need an account?</summary><p>No. You can scan products and check labels without creating an account.</p></details>
+          <details><summary>Does GleeFree guarantee a product is gluten-free?</summary><p>No. Product information can change, and an ingredient check can't rule out cross-contact. Always read the current package and contact the manufacturer when needed. GleeFree is not medical advice.</p></details>
+          <details><summary>Where does the product information come from?</summary><p>From Open Food Facts, a public product database, plus products and store sightings added by our community. Each result shows its source, and you can report data that looks wrong.</p></details>
+          <details><summary>When can I try GleeFree?</summary><p>GleeFree is in beta testing on iPhone. Email us for an invite and we'll let you know when spots open.</p></details>
+          <details><summary>How do I get help or report a problem?</summary><p>Visit our <a href="support.html">support page</a> or email <a href="mailto:hello@gleefree.com">hello@gleefree.com</a>. Read how we handle your data in our <a href="privacy.html">privacy policy</a>.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <span class="eyebrow">Be first in line</span>
+            <h2>Make room for more good food.</h2>
+            <p>Join the early-access list and help shape GleeFree.</p>
+          </div>
+          <a class="btn" href="mailto:hello@gleefree.com?subject=GleeFree%20early%20access">Request an invite <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Why GleeFree">
+      <div class="wrap values">
+        <div class="value"><svg aria-hidden="true"><use href="#i-leaf"/></svg><div><strong>Product clarity</strong><span>Know what's in your food</span></div></div>
+        <div class="value"><svg aria-hidden="true"><use href="#i-cart"/></svg><div><strong>More options</strong><span>Find products that fit your life</span></div></div>
+        <div class="value"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Eat out easier</strong><span>Gluten-free-friendly spots nearby</span></div></div>
+        <div class="value"><svg aria-hidden="true"><use href="#i-community"/></svg><div><strong>A supportive community</strong><span>Share and discover together</span></div></div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <div><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div>
-      <div>© 2026 GleeFree. Not medical advice: always read the package.</div>
+      <a class="brand" href="/" aria-label="GleeFree home"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>Glee<span class="free">Free</span></span></a>
+      <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:hello@gleefree.com">Contact</a></nav>
+      <p>© 2026 GleeFree. Not medical advice. Always read the package.</p>
     </div>
   </footer>
 </body>
