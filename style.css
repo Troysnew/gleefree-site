@@ -31,8 +31,9 @@ header.top { padding: 20px 0; }
 header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 22px; letter-spacing: -0.5px; }
 .brand img { width: 40px; height: 40px; }
-.brand .free { color: var(--teal); }
-@media (prefers-color-scheme: dark) { .brand .free { color: var(--lime); } }
+.brand { color: #073b42; }
+.brand .free { color: #72c011; }
+@media (prefers-color-scheme: dark) { .brand { color: #fff; } .brand .free { color: var(--lime); } }
 nav a { text-decoration: none; font-weight: 600; font-size: 15px; color: var(--muted); margin-left: 18px; }
 nav a:hover { color: var(--ink); }
 
