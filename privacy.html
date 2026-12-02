@@ -27,48 +27,61 @@
   <main id="main" class="page"><div class="wrap">
     <article class="doc">
       <h1>Privacy policy</h1>
-      <p class="meta">Effective November 30, 2026</p>
+      <p class="meta">Effective December 2, 2026</p>
 
-      <p>GleeFree helps people who eat gluten-free check products, find them in stores, and find places to eat. We collect as little as we can to make that work. We don't sell your data, we don't show ads, and we don't use tracking or advertising SDKs.</p>
+      <p>GleeFree helps people who eat gluten-free check products, find them in stores, cook and find places to eat. We collect as little as we can to make that work. We don't sell your data, we don't show ads, and we don't use third-party tracking or advertising SDKs.</p>
 
       <h2>No sign-up required</h2>
-      <p>You can scan and browse without an account. The first time you contribute (a review, a product, or a store sighting), the app creates an anonymous account so your contributions can be saved and you can edit them later. It isn't linked to your name, email, or phone number.</p>
+      <p>You can scan and browse without signing up. The app creates an anonymous account the first time it needs to save something for you, like a shopping list or a recipe. It isn't linked to your name, email or phone number unless you choose to add an email.</p>
+      <p>If you add an email in Settings (“Save your account”), we use it only to send you a sign-in code, so you can keep your lists and recipes on a new phone or use them on the website. We don't send marketing email.</p>
 
       <h2>What we collect</h2>
       <table>
         <tr><th>Data</th><th>When</th><th>Why</th></tr>
-        <tr><td>Anonymous account ID</td><td>When you first contribute</td><td>To save and let you edit your contributions</td></tr>
-        <tr><td>Restaurant reviews (rating, yes/no answers, notes)</td><td>When you rate a place</td><td>Shown to other users with the place</td></tr>
+        <tr><td>Anonymous account ID</td><td>The first time the app saves something for you</td><td>To keep your lists, recipes and contributions</td></tr>
+        <tr><td>Email address (optional)</td><td>Only if you save your account</td><td>To send sign-in codes. Never shown to others</td></tr>
+        <tr><td>Shopping lists</td><td>When you use lists</td><td>Synced so you and anyone you invite see the same list</td></tr>
+        <tr><td>Recipes you save or share</td><td>When you save a recipe</td><td>Kept with your account. Shared recipes are visible to other users</td></tr>
+        <tr><td>Restaurant reviews, swaps and dishes</td><td>When you add them for a place</td><td>Shown to other users with the place</td></tr>
         <tr><td>Product submissions and photos</td><td>When you add a product</td><td>Reviewed by us, then used to add the product for everyone</td></tr>
-        <tr><td>Store sightings</td><td>When you tap "I saw it at my store"</td><td>Shown to others as "where people found it"</td></tr>
-        <tr><td>Approximate location</td><td>Only when you tap "Near me"</td><td>To find nearby restaurants. Used for that search; not saved to your account</td></tr>
+        <tr><td>Store sightings</td><td>When you tap "I saw it at…"</td><td>Shown to others as "where people found it"</td></tr>
+        <tr><td>Feedback</td><td>When you send feedback in Settings</td><td>To fix problems. Includes the email you type, if any, so we can reply</td></tr>
+        <tr><td>Anonymous usage counts</td><td>While you use the app, unless you turn it off</td><td>To learn which features work, for example "a scan found the product", "a recipe import failed for this website" or a search word. Never your name, email or location</td></tr>
+        <tr><td>Approximate location or ZIP code</td><td>Only when you use "Near me" or Kroger prices</td><td>To find nearby restaurants and your nearest Kroger-family store. Used for that search; not saved to your account</td></tr>
       </table>
-      <p>Reviews, sightings, and approved products are public inside the app. They show no name, but avoid putting personal details in notes or photos.</p>
+      <p>Reviews, sightings, shared recipes and approved products are public inside the app. They show no name, but avoid putting personal details in notes or photos.</p>
 
-      <h2>What stays on your phone</h2>
+      <h2>What stays on your device</h2>
       <ul>
-        <li><strong>Camera:</strong> barcodes are read on your device. Camera images are never uploaded, except photos you choose to attach when adding a product.</li>
-        <li><strong>Scan history:</strong> your recent scans are stored only on your phone. Clear them any time in the Recent tab.</li>
+        <li><strong>Camera:</strong> barcodes and ingredient-label photos are read on your device. Images are never uploaded, except photos you choose to attach when adding a product.</li>
+        <li><strong>Scan history and settings:</strong> stored only on your device. Clear your history any time in Recent scans.</li>
       </ul>
 
       <h2>Services we use</h2>
       <ul>
-        <li><strong>Supabase</strong> hosts our database and photo storage.</li>
-        <li><strong>Open Food Facts</strong> receives the barcode you scan, to look up the product. No account information is sent.</li>
-        <li><strong>OpenStreetMap</strong> (Overpass and Nominatim) receives the map area or city you search, to find restaurants.</li>
+        <li><strong>Supabase</strong> hosts our database and photo storage, and sends sign-in codes.</li>
+        <li><strong>Open Food Facts</strong> receives the barcode or search word, to look up products. No account information is sent.</li>
+        <li><strong>OpenStreetMap</strong> and <strong>Google Maps Platform</strong> receive the map area or city you search, to find restaurants.</li>
+        <li><strong>Kroger</strong> receives your approximate location or ZIP code and product barcodes, through our server, to show prices at your nearest store.</li>
+        <li><strong>Recipe websites:</strong> when you import a recipe, our server or your phone opens that page to read the recipe.</li>
+        <li><strong>Expo</strong> delivers app updates.</li>
       </ul>
 
       <h2>How long we keep it</h2>
-      <p>Contributions stay until you delete them or ask us to. Store sightings older than 90 days stop being shown. Product photos may be kept after approval as the product's reference photos.</p>
+      <p>Lists, recipes and contributions stay until you delete them or ask us to. Store sightings older than 90 days stop being shown. Usage counts are deleted after 18 months. Product photos may be kept after approval as the product's reference photos.</p>
 
       <h2>Your choices</h2>
-      <p>To see, correct, or delete your data, email <a href="mailto:hello@gleefree.com">hello@gleefree.com</a> from the app's Support link, and we'll respond within 30 days. Deleting the app removes your scan history. Because your account is anonymous, tell us roughly what you contributed and when, so we can find it.</p>
+      <ul>
+        <li>Turn off <strong>Share anonymous usage</strong> in Settings at any time.</li>
+        <li>To see, correct or delete your data, email <a href="mailto:hello@gleefree.com">hello@gleefree.com</a> and we'll respond within 30 days. If you saved your account, send it from that email. Otherwise, tell us roughly what you contributed and when, so we can find it.</li>
+        <li>Deleting the app removes your scan history and settings.</li>
+      </ul>
 
       <h2>Children</h2>
       <p>GleeFree isn't directed at children under 13, and we don't knowingly collect their information.</p>
 
       <h2>Not medical advice</h2>
-      <p>Product results come from ingredient lists and labels, which can be wrong or change. Always read the package, and talk to your doctor about your diet.</p>
+      <p>Product results come from ingredient lists and labels, which can be wrong or change. Restaurant notes summarize what chains publish and what other diners report, and kitchens vary. Always read the package, ask your server, and talk to your doctor about your diet.</p>
 
       <h2>Changes</h2>
       <p>If we change this policy, we'll update the date above and, for important changes, tell you in the app.</p>
@@ -81,7 +94,7 @@
   <footer>
     <div class="wrap">
       <a class="brand" href="/" aria-label="GleeFree home"><svg viewBox="4 2 96 92" aria-hidden="true"><path d="M74 29A35 35 0 1 0 80 65V52H54" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M51 43C50 22 71 8 94 8C93 32 75 45 51 43Z" fill="#C8F24A"/><path d="M51 43Q66 29 82 20" fill="none" stroke="#0E5A64" stroke-width="3.5" stroke-linecap="round"/></svg><span>Glee<span class="free">Free</span></span></a>
-      <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:hello@gleefree.com">Contact</a></nav>
+      <nav aria-label="Footer"><a href="/gluten-free/">Restaurant guides</a><a href="/swaps/">Swaps</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:hello@gleefree.com">Contact</a></nav>
       <p>© 2026 GleeFree. Not medical advice. Always read the package.</p>
     </div>
   </footer>
