@@ -12,8 +12,9 @@
 .guide ul.picks li span { display: block; color: var(--muted); font-size: 15px; margin-top: 2px; }
 .guide ul.chains, .guide ul.related { columns: 2 200px; padding-left: 18px; }
 .guide ul.chains li, .guide ul.related li { margin: 4px 0; break-inside: avoid; }
-.guide .cta { background: var(--ice); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 34px 0 8px; }
-.guide .cta p { margin: 0 0 14px; }
+.guide .cta { display: block; background: var(--ice); color: var(--ink); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 34px 0 8px; box-shadow: none; }
+.guide .cta p { margin: 0 0 14px; color: var(--ink); font-size: 16px; }
+.guide .cta strong { color: var(--teal); }
 .guide .cta .btn { color: var(--on-lime); }
 .guide .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 4px; }
 .guide .toc a { border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 14px; text-decoration: none; }
