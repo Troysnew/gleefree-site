@@ -4,14 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GleeFree: gluten-free living, simplified</title>
-  <meta name="description" content="Scan a barcode for a clear gluten check, browse gluten-free products by store, and find places to eat with gluten-free options. Built by a family living with celiac disease.">
+  <meta name="description" content="A free gluten-free app for celiac families: scan a barcode for a clear gluten check, shop gluten-free by store, find places to eat, and share lists and meal plans at home.">
   <link rel="canonical" href="https://gleefree.com/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GleeFree">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://gleefree.com/">
   <meta property="og:title" content="GleeFree: gluten-free living, simplified">
-  <meta property="og:description" content="Check products, shop by store and find places to eat. Your all-in-one gluten-free companion.">
+  <meta property="og:description" content="Check products, shop by store, find places to eat and plan gluten-free meals with your family. Free in your browser.">
   <meta property="og:image" content="https://gleefree.com/og-image.png">
+  <meta property="og:image:alt" content="GleeFree logo and app">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GleeFree: gluten-free living, simplified">
+  <meta name="twitter:description" content="Check products, shop by store, find places to eat and plan gluten-free meals with your family. Free in your browser.">
   <meta name="theme-color" content="#083D46">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
@@ -21,7 +26,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GleeFree","applicationCategory":"HealthApplication","operatingSystem":"iOS, Web","description":"Barcode gluten checks, gluten-free products by store and places to eat with gluten-free options.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://gleefree.com/"}
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://gleefree.com/#org","name":"GleeFree","url":"https://gleefree.com/","logo":"https://gleefree.com/apple-touch-icon.png","email":"hello@gleefree.com"},
+    {"@type":"WebSite","@id":"https://gleefree.com/#site","name":"GleeFree","url":"https://gleefree.com/","publisher":{"@id":"https://gleefree.com/#org"}},
+    {"@type":"SoftwareApplication","name":"GleeFree","applicationCategory":"HealthApplication","operatingSystem":"iOS, Web","url":"https://app.gleefree.com/","description":"A free gluten-free app for families: barcode gluten checks, gluten-free products by store, restaurants with gluten-free options, shared shopping lists, recipes, meal plans and a pantry.","featureList":["Barcode gluten check with the reasons behind each result","Gluten-free products by store","Restaurants with gluten-free options and chain allergen notes","Recipes with gluten ingredients flagged and swaps suggested","Shared family shopping list, saved recipes and meal plan","Pantry that shows which recipes you can make","Short guides on celiac disease and gluten-free living"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://gleefree.com/#org"}},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Do I need an account to use GleeFree?","acceptedAnswer":{"@type":"Answer","text":"No. You can scan products and check labels without an account. To share lists, recipes and a meal plan with your family, save a free account with your email."}},
+      {"@type":"Question","name":"Does GleeFree guarantee a product is gluten-free?","acceptedAnswer":{"@type":"Answer","text":"No. Product information can change, and an ingredient check can't rule out cross-contact. Always read the current package and contact the manufacturer when needed. GleeFree is not medical advice."}},
+      {"@type":"Question","name":"Where does GleeFree's product information come from?","acceptedAnswer":{"@type":"Answer","text":"From Open Food Facts, a public product database, plus products and store sightings added by GleeFree members. Each result shows its source, and you can report data that looks wrong."}},
+      {"@type":"Question","name":"How do I try GleeFree?","acceptedAnswer":{"@type":"Answer","text":"GleeFree is free in your browser at app.gleefree.com. On iPhone, tap Share, then Add to Home Screen. The iPhone app is in beta; email hello@gleefree.com for an invite."}}
+    ]}
+  ]}
   </script>
 </head>
 <body>
@@ -59,7 +74,7 @@
       <nav class="navlinks" aria-label="Main">
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="/gluten-free/">Restaurant guides</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a class="btn small" href="https://app.gleefree.com/">Open the app</a>
@@ -173,13 +188,49 @@
             <span class="now">Available now</span>
             <img class="obj" src="assets/3d/mylist.webp" alt="" width="180" height="180" loading="lazy">
             <h3>Shared shopping lists</h3>
-            <p>Build a list from what you scan and share it with your household. Check items off together, live.</p>
+            <p>Build a list from what you scan and share it with your family. Check items off together, live.</p>
           </article>
           <article class="card">
             <span class="now">Available now</span>
             <img class="obj" src="assets/3d/community.webp" alt="" width="180" height="180" loading="lazy">
             <h3>Powered by the community</h3>
             <p>Add missing products, report which store you found them at, and share recipes with other members.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="family" style="padding-top:0">
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow">For the family</span>
+          <h2>Less planning at home.</h2>
+          <p>Tools for the parent who handles the gluten-free meals, and the other adults who help.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="now">Available now</span>
+            <img class="obj" src="assets/3d/family.webp" alt="" width="180" height="180" loading="lazy">
+            <h3>Family sharing</h3>
+            <p>Invite another adult in your home. You share one shopping list, saved recipes and the week's meal plan.</p>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <img class="obj" src="assets/3d/kitchen-tools.webp" alt="" width="180" height="180" loading="lazy">
+            <h3>Meal plan</h3>
+            <p>Plan the week from your saved recipes, then add what you need to your list. There are school lunch ideas too.</p>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <img class="obj" src="assets/3d/cat-pantry.webp" alt="" width="180" height="180" loading="lazy">
+            <h3>Pantry</h3>
+            <p>Note what's already in your kitchen. GleeFree skips it when you shop and shows which recipes you can make.</p>
+          </article>
+          <article class="card">
+            <span class="now">Available now</span>
+            <img class="obj" src="assets/3d/learn.webp" alt="" width="180" height="180" loading="lazy">
+            <h3>Learn the basics</h3>
+            <p>Short guides on celiac disease, reading labels, cross-contact at home, school, parties and eating out.</p>
           </article>
         </div>
       </div>
@@ -233,7 +284,7 @@
       <div class="wrap">
         <div class="center"><span class="eyebrow">FAQ</span><h2>A few things to know.</h2></div>
         <div class="faq">
-          <details><summary>Do I need an account?</summary><p>No. You can scan products and check labels without creating an account.</p></details>
+          <details><summary>Do I need an account?</summary><p>No. You can scan products and check labels without an account. To share lists, recipes and a meal plan with your family, save a free account with your email.</p></details>
           <details><summary>Does GleeFree guarantee a product is gluten-free?</summary><p>No. Product information can change, and an ingredient check can't rule out cross-contact. Always read the current package and contact the manufacturer when needed. GleeFree is not medical advice.</p></details>
           <details><summary>Where does the product information come from?</summary><p>From Open Food Facts, a public product database, plus products and store sightings added by our community. Each result shows its source, and you can report data that looks wrong.</p></details>
           <details><summary>When can I try GleeFree?</summary><p>Now. GleeFree is free in your browser at <a href="https://app.gleefree.com/">app.gleefree.com</a>. On iPhone, tap Share, then Add to Home Screen, and it works like an app. The iPhone app is in beta: email us if you'd like an invite.</p></details>
