@@ -80,6 +80,39 @@ Each guide summarizes the chain's own published allergen information, with the m
 - [Is Wingstop gluten-free?](https://gleefree.com/gluten-free/wingstop/): Wingstop's classic bone-in wings and most flavors have no wheat, but all fried food shares the same oil as breaded items. Wingstop does not claim anything is gluten-free.
 - [Is Zaxby's gluten-free?](https://gleefree.com/gluten-free/zaxbys/): At Zaxby's the bone-in Traditional Wings, crinkle fries, cole slaw and milkshakes have no wheat or gluten listed in the official chart. All breaded chicken, the grilled chicken and every salad list wheat, and Zaxby's says food is made on shared equipment.
 
+## Guides for families
+
+Short guides on celiac disease and gluten-free living, written for parents. General information, not medical advice.
+
+- [What celiac disease is](https://gleefree.com/learn/what-is-celiac/): What gluten does in the body, and why the diet is the treatment.
+- [Celiac, sensitivity or wheat allergy?](https://gleefree.com/learn/celiac-vs-others/): Three different conditions, three different levels of caution.
+- [Why “a little” still matters](https://gleefree.com/learn/why-crumbs-matter/): How small amounts of gluten add up, and what “20 ppm” means.
+- [Your first week after a diagnosis](https://gleefree.com/learn/first-week/): A calm checklist for the first few days.
+- [Where gluten hides](https://gleefree.com/learn/hidden-gluten/): The ingredient names that mean gluten, and the ones that don’t.
+- [“Gluten-free” vs. “certified”](https://gleefree.com/learn/gf-labels/): What each label promises, and what “may contain” means.
+- [The oats question](https://gleefree.com/learn/oats/): Why regular oats aren’t safe, and what to look for.
+- [Cross-contact in your kitchen](https://gleefree.com/learn/cross-contact/): The everyday spots where crumbs travel.
+- [Gluten-free baking basics](https://gleefree.com/learn/gf-baking/): Why GF dough acts differently, and how to get good results.
+- [Foods that are naturally gluten-free](https://gleefree.com/learn/naturally-gf/): Most of a healthy plate already is.
+- [Keeping school safe](https://gleefree.com/learn/school/): Teachers, cafeterias, classroom crafts and 504 plans.
+- [Parties, sleepovers and grandparents](https://gleefree.com/learn/parties/): Helping your child feel included, not left out.
+- [Ordering at restaurants](https://gleefree.com/learn/eating-out/): What to ask, and the dishes most likely to cause trouble.
+- [Why shared fryers matter](https://gleefree.com/learn/shared-fryers/): The hidden risk behind “gluten-free” fries.
+- [12 gluten-free school lunch ideas](https://gleefree.com/gluten-free-school-lunches/): lunchbox ideas with what to buy and what to check on each label
+
+## Gluten-free groceries by store
+
+Products with a gluten-free label or certification, grouped by aisle. Product data from Open Food Facts (Open Database License).
+
+- [Gluten-free at Aldi](https://gleefree.com/stores/aldi/): 137 products
+- [Gluten-free at Walmart](https://gleefree.com/stores/walmart/): 217 products
+- [Gluten-free at Publix](https://gleefree.com/stores/publix/): 37 products
+- [Gluten-free at Kroger](https://gleefree.com/stores/kroger/): 298 products
+- [Gluten-free at Target](https://gleefree.com/stores/target/): 32 products
+- [Gluten-free at Trader Joe's](https://gleefree.com/stores/trader-joes/): 109 products
+- [Gluten-free at Costco](https://gleefree.com/stores/costco/): 109 products
+- [Gluten-free at Whole Foods](https://gleefree.com/stores/whole-foods/): 154 products
+
 ## Other pages
 
 - [All restaurant guides](https://gleefree.com/gluten-free/): every chain on one page, grouped by how many gluten-free options it has

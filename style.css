@@ -151,6 +151,11 @@ h2 { font-size: clamp(32px, 4vw, 46px); line-height: 1.12; letter-spacing: -0.04
 .icon { width: 56px; height: 56px; border-radius: 17px; background: var(--mint); color: var(--teal); display: grid; place-items: center; margin-bottom: 18px; }
 .icon svg { width: 28px; height: 28px; }
 .icon.lime { background: var(--lime); color: var(--on-lime); }
+.card:has(h3 a) { position: relative; }
+.card h3 a { color: inherit; text-decoration: none; }
+.card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card h3 a:focus-visible { outline: none; }
+.card:has(h3 a:focus-visible) { outline: 3px solid var(--teal); outline-offset: 2px; }
 .card h3 { font-size: 19px; letter-spacing: -0.3px; margin-bottom: 6px; }
 .card p { color: var(--muted); font-size: 15px; margin: 0; }
 .now { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--cert); background: var(--cert-bg); padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
