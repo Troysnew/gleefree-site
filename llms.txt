@@ -2,7 +2,7 @@
 
 > GleeFree is a free gluten-free app for families living with celiac disease or a gluten allergy. It checks products by barcode, lists gluten-free products by store, finds restaurants with gluten-free options, and keeps shared shopping lists, recipes and meal plans for the household. It was built by a family after a celiac disease diagnosis at home. It is not medical advice.
 
-The app runs in the browser at https://app.gleefree.com/ and is in beta on iPhone. Product results come from Open Food Facts plus products and store sightings added by GleeFree members. Each result says where its information came from. A result is one of: certified gluten-free (third-party seal such as GFCO), labeled gluten-free (US rule: under 20 ppm), no gluten ingredients found (ingredient list only), use caution, contains gluten, or unable to verify.
+The app runs in the browser at https://app.gleefree.com/ and is in beta on iPhone (join on TestFlight: https://testflight.apple.com/join/fChnhPqg). Product results come from Open Food Facts plus products and store sightings added by GleeFree members. Each result says where its information came from. A result is one of: certified gluten-free (third-party seal such as GFCO), labeled gluten-free (US rule: under 20 ppm), no gluten ingredients found (ingredient list only), use caution, contains gluten, or unable to verify.
 
 ## Restaurant guides
 
